@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.SignUp-section {
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url("bk_image/food.webp");
+    text-align: center;
+}
+
+
+body h2 {
+    margin-top: 40px;
+    text-align: center;
+    color: white;
+    font-weight: 500;
+    font-size: 40;
+}
+
+.firstname {
+    margin-top: 15px;
+    color: white;
+    margin-right: 372px;
+    font-size: 30;
+}
+
+form input[type="text"] {
+    width: 450px;
+    height: 30px;
+    margin-top: 10px;
+    border-radius: 5px;
+    background: none;
+    color: white;
+    border-color: white;
+}
+
+.lastname {
+    margin-top: 15px;
+    color: white;
+    margin-right: 372px;
+    font-size: 30;
+}
+
+.user {
+    margin-top: 15px;
+    color: white;
+    margin-right: 390px;
+    font-size: 30;
+}
+
+.e-mail {
+    margin-top: 15px;
+    color: white;
+    margin-right: 395px;
+    font-size: 30;
+}
+
+.password {
+    margin-top: 15px;
+    color: white;
+    margin-right: 375px;
+    font-size: 30;
+}
+
+form input[type="password"] {
+    width: 450px;
+    height: 30px;
+    margin-top: 10px;
+    border-radius: 5px;
+    background: none;
+    color: white;
+    border-color: white;
+}
+
+.confirmation {
+    margin-top: 15px;
+    color: white;
+    margin-right: 286px;
+    font-size: 30;
+}
+
+button {
+    margin-top: 10px;
+    height: 35px;
+    width: 450px;
+    border-radius: 0.7rem;
+    font-size: 17px;
+    opacity: 0.7;
+    color: gray;
+    cursor: pointer;
+}
+
+.registered {
+    color: white;
+    margin-top: 10px;
+}
+
+.registered a {
+    color: white;
+}
